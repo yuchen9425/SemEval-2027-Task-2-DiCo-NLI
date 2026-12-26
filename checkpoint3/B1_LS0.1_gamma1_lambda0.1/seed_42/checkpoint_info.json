@@ -1,0 +1,4 @@
+{
+  "best_checkpoint": "/content/diconli_training_tmp/deberta_v3_base/directional_consistency_v1/B1_42_krznrdka/checkpoint-651",
+  "best_metric": 0.8326180213546611
+}

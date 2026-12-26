@@ -1,0 +1,43 @@
+{
+  "model_id": "microsoft/deberta-v3-base",
+  "max_length": 64,
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "grad_accum": 1,
+  "epochs": 5,
+  "weight_decay": 0.01,
+  "experiment_id": "E8",
+  "learning_rate": 3e-05,
+  "warmup_ratio": 0.1,
+  "label_smoothing": 0.1,
+  "weighted_ce": false,
+  "use_reverse_aug": true,
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "seed": 46,
+  "train_rows_original": 3042,
+  "train_rows_used": 3466,
+  "dev_rows": 660,
+  "labels": [
+    "FORWARD_ENTAILMENT",
+    "BACKWARD_ENTAILMENT",
+    "EQUIVALENCE",
+    "NEGATIVE_OTHER"
+  ],
+  "selection_metric": "dev_weighted_f1",
+  "optimizer": "trainer_default",
+  "scheduler": "trainer_default",
+  "fp16": false,
+  "bf16": false,
+  "train_sha256": "5e8dd9f3a7e000933fec3c9e64d064f9a25586f141f58d6e6afb47c4fc797211",
+  "dev_sha256": "80b7152f7ccf0d349d42ad2f098988106689b918b36337e5756b121d17513511",
+  "reference_sha256": "8d5cd11c1c60df3c9b59254d12a60fb2cf43e91dde01b46c8a8f296b806134bc",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "4.57.6",
+  "datasets_version": "5.0.1",
+  "accelerate_version": "1.16.0"
+}

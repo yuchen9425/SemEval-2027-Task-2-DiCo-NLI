@@ -1,0 +1,38 @@
+{
+  "model_key": "modernbert_base",
+  "model_id": "answerdotai/ModernBERT-base",
+  "seed": 42,
+  "weighted_f1": 0.659370941761205,
+  "macro_f1": 0.6359155904641154,
+  "accuracy": 0.6575757575757576,
+  "macro_precision": 0.6377838280056889,
+  "macro_recall": 0.6365715851111187,
+  "per_class": {
+    "FORWARD_ENTAILMENT": {
+      "precision": 0.797752808988764,
+      "recall": 0.7473684210526316,
+      "f1": 0.7717391304347826,
+      "support": 190
+    },
+    "BACKWARD_ENTAILMENT": {
+      "precision": 0.6714975845410628,
+      "recall": 0.7315789473684211,
+      "f1": 0.7002518891687658,
+      "support": 190
+    },
+    "EQUIVALENCE": {
+      "precision": 0.6496815286624203,
+      "recall": 0.5862068965517241,
+      "f1": 0.6163141993957704,
+      "support": 174
+    },
+    "NEGATIVE_OTHER": {
+      "precision": 0.4322033898305085,
+      "recall": 0.4811320754716981,
+      "f1": 0.45535714285714285,
+      "support": 106
+    }
+  },
+  "official_soft_cons": null,
+  "official_hard_cons": null
+}

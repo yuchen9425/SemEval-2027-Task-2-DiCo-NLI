@@ -1,0 +1,33 @@
+{
+  "weighted_f1": 0.8360206513881563,
+  "macro_f1": 0.8167994333027927,
+  "accuracy": 0.8333333333333334,
+  "per_class": {
+    "FORWARD_ENTAILMENT": {
+      "precision": 0.9086021505376344,
+      "recall": 0.8894736842105263,
+      "f1": 0.898936170212766,
+      "support": 190
+    },
+    "BACKWARD_ENTAILMENT": {
+      "precision": 0.8894736842105263,
+      "recall": 0.8894736842105263,
+      "f1": 0.8894736842105263,
+      "support": 190
+    },
+    "EQUIVALENCE": {
+      "precision": 0.8589743589743589,
+      "recall": 0.7701149425287356,
+      "f1": 0.8121212121212121,
+      "support": 174
+    },
+    "NEGATIVE_OTHER": {
+      "precision": 0.609375,
+      "recall": 0.7358490566037735,
+      "f1": 0.6666666666666666,
+      "support": 106
+    }
+  },
+  "bias": null,
+  "note": "本地分類診斷；正式分數另由官方 scorer 產生"
+}

@@ -1,0 +1,38 @@
+{
+  "model_key": "deberta_v3_base",
+  "model_id": "microsoft/deberta-v3-base",
+  "seed": 42,
+  "weighted_f1": 0.8268624465107369,
+  "macro_f1": 0.806399804646129,
+  "accuracy": 0.8272727272727273,
+  "macro_precision": 0.8089931173006583,
+  "macro_recall": 0.8051461607825681,
+  "per_class": {
+    "FORWARD_ENTAILMENT": {
+      "precision": 0.9171270718232044,
+      "recall": 0.8736842105263158,
+      "f1": 0.894878706199461,
+      "support": 190
+    },
+    "BACKWARD_ENTAILMENT": {
+      "precision": 0.8691099476439791,
+      "recall": 0.8736842105263158,
+      "f1": 0.8713910761154856,
+      "support": 190
+    },
+    "EQUIVALENCE": {
+      "precision": 0.783068783068783,
+      "recall": 0.8505747126436781,
+      "f1": 0.8154269972451791,
+      "support": 174
+    },
+    "NEGATIVE_OTHER": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6226415094339622,
+      "f1": 0.6439024390243903,
+      "support": 106
+    }
+  },
+  "official_soft_cons": null,
+  "official_hard_cons": null
+}

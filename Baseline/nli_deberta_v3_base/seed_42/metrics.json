@@ -1,0 +1,38 @@
+{
+  "model_key": "nli_deberta_v3_base",
+  "model_id": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "seed": 42,
+  "weighted_f1": 0.8418876712596501,
+  "macro_f1": 0.8241288092285839,
+  "accuracy": 0.8409090909090909,
+  "macro_precision": 0.8244782335635592,
+  "macro_recall": 0.8252088826490429,
+  "per_class": {
+    "FORWARD_ENTAILMENT": {
+      "precision": 0.9364161849710982,
+      "recall": 0.8526315789473684,
+      "f1": 0.8925619834710744,
+      "support": 190
+    },
+    "BACKWARD_ENTAILMENT": {
+      "precision": 0.864321608040201,
+      "recall": 0.9052631578947369,
+      "f1": 0.884318766066838,
+      "support": 190
+    },
+    "EQUIVALENCE": {
+      "precision": 0.8305084745762712,
+      "recall": 0.8448275862068966,
+      "f1": 0.8376068376068376,
+      "support": 174
+    },
+    "NEGATIVE_OTHER": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6981132075471698,
+      "f1": 0.6820276497695853,
+      "support": 106
+    }
+  },
+  "official_soft_cons": null,
+  "official_hard_cons": null
+}

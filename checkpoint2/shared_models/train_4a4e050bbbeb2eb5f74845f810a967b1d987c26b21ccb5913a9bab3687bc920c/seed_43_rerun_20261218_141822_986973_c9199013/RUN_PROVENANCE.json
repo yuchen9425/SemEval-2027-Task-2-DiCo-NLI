@@ -1,0 +1,13 @@
+{
+  "action": "reinference",
+  "source_run": "/content/drive/MyDrive/DiCo_NLI_3models/checkpoint2_results/E6/seed_43_rerun_20261218_091534_020478_b51f9907",
+  "model_source": "/content/drive/MyDrive/DiCo_NLI_3models/checkpoint2_results/E6/seed_43_rerun_20261218_091534_020478_b51f9907/best_model",
+  "session": "20261218_141508_244908_54cdeea5",
+  "current_environment": {
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "4.57.6",
+    "datasets_version": "5.0.1",
+    "accelerate_version": "1.16.0"
+  },
+  "note": "共用模型，不複製權重"
+}

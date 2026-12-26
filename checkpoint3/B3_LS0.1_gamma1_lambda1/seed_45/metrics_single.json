@@ -1,0 +1,40 @@
+{
+  "N_bias": 0.0,
+  "weighted_f1": 0.8405444791466001,
+  "soft_cons": 0.8447653429602888,
+  "hard_cons": 0.8231046931407943,
+  "macro_f1": 0.8180006472150575,
+  "accuracy": 0.8348484848484848,
+  "negative_recall": 0.7641509433962265,
+  "negative_precision": 0.5547945205479452,
+  "negative_f1": 0.6428571428571429,
+  "diagnostic_soft_cons": 0.8447653429602888,
+  "diagnostic_hard_cons": 0.8231046931407943,
+  "diagnostic_pair_count": 277,
+  "per_class": {
+    "FORWARD_ENTAILMENT": {
+      "precision": 0.9193548387096774,
+      "recall": 0.9,
+      "f1": 0.9095744680851063,
+      "support": 190
+    },
+    "BACKWARD_ENTAILMENT": {
+      "precision": 0.9243243243243243,
+      "recall": 0.9,
+      "f1": 0.912,
+      "support": 190
+    },
+    "EQUIVALENCE": {
+      "precision": 0.8951048951048951,
+      "recall": 0.735632183908046,
+      "f1": 0.807570977917981,
+      "support": 174
+    },
+    "NEGATIVE_OTHER": {
+      "precision": 0.5547945205479452,
+      "recall": 0.7641509433962265,
+      "f1": 0.6428571428571429,
+      "support": 106
+    }
+  }
+}

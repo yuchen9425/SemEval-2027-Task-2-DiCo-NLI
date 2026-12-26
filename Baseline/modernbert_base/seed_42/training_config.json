@@ -1,0 +1,23 @@
+{
+  "model_key": "modernbert_base",
+  "model_id": "answerdotai/ModernBERT-base",
+  "seed": 42,
+  "max_length": 64,
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "grad_accum": 1,
+  "learning_rate": 2e-05,
+  "epochs": 5,
+  "weight_decay": 0.01,
+  "reverse_augmentation": false,
+  "class_weights": false,
+  "selection_metric": "dev_weighted_f1",
+  "train_size": 3042,
+  "dev_size": 660,
+  "best_checkpoint": "/content/diconli_training_tmp/modernbert_base/seed_42/checkpoint-764",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "4.57.6",
+  "train_sha256": "5e8dd9f3a7e000933fec3c9e64d064f9a25586f141f58d6e6afb47c4fc797211",
+  "dev_sha256": "80b7152f7ccf0d349d42ad2f098988106689b918b36337e5756b121d17513511",
+  "reference_sha256": "8d5cd11c1c60df3c9b59254d12a60fb2cf43e91dde01b46c8a8f296b806134bc"
+}
