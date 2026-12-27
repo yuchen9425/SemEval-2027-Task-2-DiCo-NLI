@@ -9,12 +9,12 @@
 DiCo-NLI
 以兩個短語（`text1`、`text2`）為輸入，判斷兩者之間的語意關係，共分為四類：
 
-  Label                   說明
-  ----------------------- --------------------
-  `FORWARD_ENTAILMENT`    text1 蘊涵 text2
-  `BACKWARD_ENTAILMENT`   text2 蘊涵 text1
-  `EQUIVALENCE`           兩個短語語意等價
-  `NEGATIVE_OTHER`        不屬於以上三種關係
+| Label                 | 說明               |
+|:----------------------|:-------------------|
+| `FORWARD_ENTAILMENT`  | text1 蘊涵 text2   |
+| `BACKWARD_ENTAILMENT` | text2 蘊涵 text1   |
+| `EQUIVALENCE`         | 兩個短語語意等價   |
+| `NEGATIVE_OTHER`      | 不屬於以上三種關係 |
 
 主要評估指標：
 
