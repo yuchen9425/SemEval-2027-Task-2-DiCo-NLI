@@ -1,0 +1,9 @@
+﻿check,value
+Train unique instance_id,3042
+Train repeated instance_id,0
+Dev repeated instance_id,0
+Train/Dev shared instance_id,0
+Train/Dev shared pair_id,0
+Train/Dev shared unordered text pairs,7
+Train fully duplicated rows,0
+Dev fully duplicated rows,0
