@@ -1,7 +1,7 @@
 # SemEval-2027 Task 2: DiCo-NLI
 ## Track 1 — English
 
-本 Repository 整理第 12 組參與 **SemEval-2027 Task 2: DiCo-NLI（Track 1, English）** 的模型實驗、參數測試、預測結果與分析紀錄。
+本 Repository 整理 **SemEval-2027 Task 2: DiCo-NLI（Track 1, English）** 的模型實驗、參數測試、預測結果與分析紀錄。
 
 本專案主要分成三個階段：
 
@@ -12,8 +12,6 @@
 > **資料與結果說明**
 >
 > - Repository 以保存實驗過程與結果為主，包含各實驗資料夾、Seed 紀錄、評估輸出及彙整檔案。
-> - Google Drive 中的原始資料不會因本次整理而刪除或移動。
-> - 部分大型 `.safetensors` 權重檔在搬移時刻意略過，因此不能將本 Repository 視為所有模型權重的完整備份。
 > - 比賽官方資料集及其文字內容不隨 Repository 提供，請至[官方任務網站](https://inigolopezgazpio.net/SemEval-2027-Task-2-DiCo-NLI/)取得。
 > - 若結果來自 dev set，應視為開發階段的模型選擇與比較依據，不等同於隱藏 test set 的最終表現。
 
@@ -60,8 +58,6 @@ DiCo-NLI 的輸入為兩個短語（`text1`、`text2`），模型需要判斷兩
 | NLI-DeBERTa-v3-base | 經 NLI 任務訓練的 DeBERTa 模型 |
 | ModernBERT | ModernBERT 預訓練模型 |
 
-其中，Checkpoint 2 與 Checkpoint 3 的實驗紀錄另外整理於各自資料夾，不應與 Baseline 混為同一組實驗。
-
 ---
 
 ## 3. Baseline Experiments
@@ -74,8 +70,8 @@ DiCo-NLI 的輸入為兩個短語（`text1`、`text2`），模型需要判斷兩
 - 模型評估指標與分類結果。
 - Confusion Matrix。
 - Per-class metrics。
-- Predictions 與 submission 檔案（依各實驗實際產出而定）。
-- 模型訓練或推論過程的相關紀錄（依資料夾實際保存內容而定）。
+- Predictions 與 submission 檔案。
+- 模型訓練或推論過程的相關紀錄。
 
 ### Baseline DeBERTa reference result
 
@@ -93,11 +89,11 @@ DiCo-NLI 的輸入為兩個短語（`text1`、`text2`），模型需要判斷兩
 
 ## 4. Checkpoint 2 — E1 to E9
 
-`checkpoint2/` 收錄 Checkpoint 2 的九組實驗（E1–E9）。這一階段與 Checkpoint 3 是不同的實驗階段，請勿將兩者合併解讀。
+`checkpoint2/` 收錄九組實驗（E1–E9）。
 
 ### Experiment inventory
 
-依 `experiment_summary.csv` 的盤點結果，Checkpoint 2 各實驗的檔案數量與資料量如下：
+依 `experiment_summary.csv` 的盤點結果，各實驗的檔案數量與資料量如下：
 
 | Experiment | Files | Approx. size | Model artifacts* | Result files |
 |---|---:|---:|---:|---:|
@@ -127,7 +123,7 @@ Checkpoint 2 主要用來記錄 DeBERTa-v3-base 在不同訓練設定與推論�
 
 E8 的實驗整理包含資料增強、Label Smoothing、對稱化推論及多 Seed Ensemble 等策略。E9 則保留後續實驗與更多 Seed 的輸出紀錄。
 
-> E1–E9 的完整參數差異與各次實驗結果，請搭配 Repository 中的 `experiment_inventory.csv`、`experiment_summary.csv`（若有更新版本）及各實驗資料夾中的設定檔、metrics 檔案判讀。本 README 不以推測方式補寫未經結果檔確認的單次實驗參數或分數。
+> E1–E9 的完整參數差異與各次實驗結果，請搭配 Repository 中的 `experiment_inventory.csv`、`experiment_summary.csv`及各實驗資料夾中的設定檔、metrics 檔案判讀。
 
 ### Shared models
 
@@ -137,7 +133,7 @@ E8 的實驗整理包含資料增強、Label Smoothing、對稱化推論及多 S
 
 ## 5. Checkpoint 3 — A0 to C4
 
-`checkpoint3/` 收錄 Checkpoint 3 的參數比較實驗，包含 A0、B0–B4 與 C1–C4。這些實驗與 Checkpoint 2 的 E1–E9 分開管理。
+`checkpoint3/` 收錄的參數比較實驗，包含 A0、B0–B4 與 C1–C4。
 
 ### Experiment settings and inventory
 
@@ -221,9 +217,6 @@ SemEval-2027-Task-2-DiCo-NLI/
 ├── .gitattributes
 ├── .gitignore
 └── README.md
-```
-
-實際 Repository 仍可能包含 Notebook、程式碼、submission、預測結果及其他分析檔案；上方僅列出主要資料夾與代表性檔案。
 
 ---
 
